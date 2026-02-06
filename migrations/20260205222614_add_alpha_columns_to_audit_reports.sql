@@ -1,0 +1,4 @@
+ALTER TABLE audit_reports
+ADD COLUMN alpha_decision ENUM('PENDING', 'BUY', 'PASS', 'REJECT') DEFAULT NULL,
+ADD COLUMN alpha_confidence INT DEFAULT NULL,
+ADD COLUMN alpha_reasoning TEXT DEFAULT NULL;

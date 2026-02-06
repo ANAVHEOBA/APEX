@@ -1,0 +1,8 @@
+/target
+.env
+.env.backup
+**/*.log
+tmp/
+.vscode/
+.idea/
+*.swp
